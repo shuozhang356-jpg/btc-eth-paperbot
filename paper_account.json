@@ -1,18 +1,18 @@
 {
-  "cash": 6958.248046949659,
+  "cash": 9065.73097747161,
   "positions": {
     "ETHUSDT": {
       "qty": 0.0,
       "avg_price": 0.0
     },
     "BTCUSDT": {
-      "qty": 0.048336889304966046,
-      "avg_price": 47542.419330000004
+      "qty": 0.0,
+      "avg_price": 0.0
     }
   },
   "last_candle": {
-    "BTCUSDT": "1797414600000",
-    "ETHUSDT": "1797414600000"
+    "BTCUSDT": "1797450000000",
+    "ETHUSDT": "1797450000000"
   },
   "trades": [
     {
@@ -230,20 +230,28 @@
       "price": 1475.21,
       "qty": 1.6008771972349618,
       "fee": 1.1802246175539608
+    },
+    {
+      "time": "2026-12-16T19:50:00.393132+00:00",
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "price": 43643.52,
+      "qty": 0.048336889304966046,
+      "fee": 1.054268599560756
     }
   ],
   "created_at": "2026-10-31T23:18:23.952421+00:00",
   "daily_start_equity": 10000.0,
   "daily_date": "2026-10-31",
-  "updated_at": "2026-12-16T09:55:36.746131+00:00",
+  "updated_at": "2026-12-16T19:50:01.270158+00:00",
   "last_prices": {
-    "BTCUSDT": 43894.04,
-    "ETHUSDT": 1370.14
+    "BTCUSDT": 43643.52,
+    "ETHUSDT": 1347.09
   },
   "last_signals": [
-    "BTCUSDT: HOLD RSI=28.73",
-    "ETHUSDT: HOLD RSI=35.07"
+    "BTCUSDT: \u6a21\u62df\u5356\u51fa",
+    "ETHUSDT: HOLD RSI=89.03"
   ],
-  "equity": 9079.9494,
-  "total_return_pct": -9.2005
+  "equity": 9065.731,
+  "total_return_pct": -9.3427
 }
