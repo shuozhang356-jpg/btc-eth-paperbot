@@ -11,8 +11,8 @@
     }
   },
   "last_candle": {
-    "BTCUSDT": "1798401600000",
-    "ETHUSDT": "1798401600000"
+    "BTCUSDT": "1798414800000",
+    "ETHUSDT": "1798414800000"
   },
   "trades": [
     {
@@ -243,14 +243,14 @@
   "created_at": "2026-10-31T23:18:23.952421+00:00",
   "daily_start_equity": 10000.0,
   "daily_date": "2026-10-31",
-  "updated_at": "2026-12-27T20:05:14.823022+00:00",
+  "updated_at": "2026-12-27T23:46:19.260795+00:00",
   "last_prices": {
-    "BTCUSDT": 50061.22,
-    "ETHUSDT": 1604.85
+    "BTCUSDT": 49185.7,
+    "ETHUSDT": 1574.8
   },
   "last_signals": [
-    "BTCUSDT: HOLD RSI=32.86",
-    "ETHUSDT: HOLD RSI=33.47"
+    "BTCUSDT: HOLD RSI=36.32",
+    "ETHUSDT: HOLD RSI=44.08"
   ],
   "equity": 9065.731,
   "total_return_pct": -9.3427
